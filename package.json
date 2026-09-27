@@ -1,0 +1,37 @@
+{
+  "name": "course-analyzer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Universal course analyzer — extract full course structure from any e-learning platform you have access to.",
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*",
+    "tools/*"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "typecheck": "tsc -b",
+    "build": "tsc -b && node tools/build-ui.mjs",
+    "build:backend": "tsc -b",
+    "build:ui": "node tools/build-ui.mjs",
+    "start": "node apps/server/dist/index.js",
+    "dev": "tsc -b && node tools/build-ui.mjs && node apps/server/dist/index.js",
+    "record": "tsx tools/adapter-devkit/src/record.ts",
+    "scaffold": "tsx tools/adapter-devkit/src/scaffold.ts",
+    "test": "node tools/selftest.mjs",
+    "test:e2e": "node tools/e2e-smoke.mjs",
+    "test:server": "node tools/server-http-test.mjs",
+    "install:browser": "playwright install chromium"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/ws": "^8.5.13",
+    "concurrently": "^9.1.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}

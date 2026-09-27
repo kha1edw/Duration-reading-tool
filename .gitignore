@@ -1,0 +1,25 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.env
+.env.local
+
+# Persisted browser sessions — NEVER commit (contain your login cookies)
+profiles/
+
+# Recorded fixtures may contain private data
+fixtures/*.har
+fixtures/**/dom-*.html
+
+# Exported reports
+exports/
+
+# Playwright
+test-results/
+playwright-report/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

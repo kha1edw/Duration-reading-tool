@@ -1,0 +1,10 @@
+{
+  "files": [],
+  "references": [
+    { "path": "./packages/core" },
+    { "path": "./packages/browser" },
+    { "path": "./packages/video" },
+    { "path": "./packages/adapters" },
+    { "path": "./apps/server" }
+  ]
+}
