@@ -10,7 +10,7 @@
     "tools/*"
   ],
   "engines": {
-    "node": ">=20"
+    "node": ">=22.13"
   },
   "scripts": {
     "typecheck": "tsc -b",
@@ -24,7 +24,11 @@
     "test": "node tools/selftest.mjs",
     "test:e2e": "node tools/e2e-smoke.mjs",
     "test:server": "node tools/server-http-test.mjs",
-    "install:browser": "playwright install chromium"
+    "install:browser": "playwright install chromium",
+    "build:xvast": "tsc -b packages/video-probe packages/local-session packages/tutor-lms",
+    "test:xvast": "node --disable-warning=ExperimentalWarning --test \"packages/video-probe/dist/**/*.test.js\" \"packages/local-session/dist/**/*.test.js\" \"packages/tutor-lms/dist/**/*.test.js\"",
+    "xvast:diagnose": "node --disable-warning=ExperimentalWarning packages/local-session/dist/diagnose.js",
+    "xvast:course": "node --disable-warning=ExperimentalWarning packages/tutor-lms/dist/cli.js"
   },
   "devDependencies": {
     "@types/node": "^22.10.0",

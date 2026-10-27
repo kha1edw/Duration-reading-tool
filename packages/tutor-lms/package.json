@@ -1,0 +1,22 @@
+{
+  "name": "@course-analyzer/tutor-lms",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Tutor LMS / H2 Academy course + lesson parsing and duration analysis (port of course_duration.py).",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@course-analyzer/video-probe": "1.0.0",
+    "@course-analyzer/local-session": "1.0.0"
+  }
+}

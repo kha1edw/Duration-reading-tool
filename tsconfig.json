@@ -1,10 +1,29 @@
 {
   "files": [],
   "references": [
-    { "path": "./packages/core" },
-    { "path": "./packages/browser" },
-    { "path": "./packages/video" },
-    { "path": "./packages/adapters" },
-    { "path": "./apps/server" }
+    {
+      "path": "./packages/core"
+    },
+    {
+      "path": "./packages/browser"
+    },
+    {
+      "path": "./packages/video"
+    },
+    {
+      "path": "./packages/adapters"
+    },
+    {
+      "path": "./apps/server"
+    },
+    {
+      "path": "./packages/video-probe"
+    },
+    {
+      "path": "./packages/local-session"
+    },
+    {
+      "path": "./packages/tutor-lms"
+    }
   ]
 }

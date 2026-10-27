@@ -1,0 +1,19 @@
+{
+  "name": "@course-analyzer/video-probe",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Video duration probes from metadata only: MP4 mvhd via HTTP Range, HLS (#EXTINF sum), Bunny Stream.",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "dependencies": {}
+}

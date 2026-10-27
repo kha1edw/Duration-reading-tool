@@ -23,3 +23,6 @@ playwright-report/
 Thumbs.db
 .vscode/
 .idea/
+
+# Reports written by the xvast:course CLI (may contain private course data)
+/reports/
